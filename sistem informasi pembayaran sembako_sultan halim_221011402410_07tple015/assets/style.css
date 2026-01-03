@@ -1,0 +1,74 @@
+/* =========================
+   BASIC CLEAN STYLE
+========================= */
+body {
+    background-color: #f4f6f8;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+}
+
+/* =========================
+   CONTAINER & CARD
+========================= */
+.container {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 15px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.title {
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   TABLE
+========================= */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.table thead {
+    background-color: #e5e7eb;
+}
+
+.table th {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+    font-weight: bold;
+}
+
+.table td {
+    padding: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.table tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+/* =========================
+   ALIGNMENT
+========================= */
+.right {
+    text-align: right;
+}
+
+.total {
+    font-weight: bold;
+    color: #047857;
+}
